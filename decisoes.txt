@@ -1,0 +1,10 @@
+
+1.Armazenamento Offline  : Usei AsyncStorage para persistência de dados local, que é simples e adequado para este caso de uso.
+
+2.Navegação  : Implementei navegação em pilha com React Navigation, que é a solução mais popular para navegação em React Native.
+
+3.Interface do Usuário  : Mantive a interface simples e próxima dos designs fornecidos, focando na funcionalidade em vez de elementos visuais complexos.
+
+4.Validação Básica  : Implementei validações simples (como verificar se o email contém "@") para garantir dados mínimos necessários.
+
+5.Estado Local  : Usei estado local para gerenciar os dados do formulário, o que é adequado para este fluxo linear.
